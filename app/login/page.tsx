@@ -30,7 +30,7 @@ export default function LoginPage() {
           { name: "password", label: "Password", type: "password", placeholder: "Enter your password" },
         ]}
         submitLabel="Sign In"
-        footerText="Don’t have an account?"
+        footerText="Donï¿½t have an account?"
         footerLinkLabel="Create one"
         footerHref="/signup"
         helperLinkLabel="Forgot password?"

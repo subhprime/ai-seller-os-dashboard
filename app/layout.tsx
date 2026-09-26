@@ -8,6 +8,10 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "AI Seller OS",
   description: "AI-powered operating system for Meesho, Amazon, and Flipkart sellers.",
+  openGraph: {
+    title: "AI Seller OS",
+    description: "AI-powered operating system for Meesho, Amazon, and Flipkart sellers.",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

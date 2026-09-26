@@ -27,7 +27,7 @@ export function MarketplaceBreakdown() {
     <Card className="border-border/60 shadow-sm">
       <CardHeader className="pb-4">
         <CardTitle className="text-base">Marketplace Breakdown</CardTitle>
-        <p className="text-sm text-muted-foreground">Today's performance across all platforms.</p>
+        <p className="text-sm text-muted-foreground">Today&apos;s performance across all platforms.</p>
       </CardHeader>
       <CardContent className="space-y-5">
         {PLATFORMS.map((p) => {

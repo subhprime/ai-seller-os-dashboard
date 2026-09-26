@@ -41,7 +41,7 @@ export function RevenueChart() {
       <CardHeader className="flex flex-row items-center justify-between pb-4">
         <div>
           <CardTitle className="text-base">Revenue Trend</CardTitle>
-          <p className="mt-1 text-sm text-muted-foreground">Monthly channel-wise revenue — last 7 months</p>
+          <p className="mt-1 text-sm text-muted-foreground">Monthly channel-wise revenue ï¿½ last 7 months</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
           {LEGEND.map((l) => (

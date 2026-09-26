@@ -12,7 +12,7 @@ export function Logo({ className }: { className?: string }) {
           <span>AI Seller OS</span>
           <Sparkles className="h-4 w-4 text-brand-500" />
         </div>
-        <p className="text-xs text-muted-foreground">Meesho · Amazon · Flipkart</p>
+        <p className="text-xs text-muted-foreground">Meesho ï¿½ Amazon ï¿½ Flipkart</p>
       </div>
     </div>
   );

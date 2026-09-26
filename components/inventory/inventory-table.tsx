@@ -251,7 +251,7 @@ export function InventoryTable({
         {filtered.length > 0 && (
           <div className="mt-5 flex flex-col items-center justify-between gap-3 sm:flex-row">
             <p className="text-xs text-muted-foreground">
-              Showing <span className="font-semibold">{start}–{end}</span> of{" "}
+              Showing <span className="font-semibold">{start}ï¿½{end}</span> of{" "}
               <span className="font-semibold">{filtered.length}</span> products
             </p>
             <div className="flex items-center gap-1">
@@ -282,7 +282,7 @@ export function InventoryTable({
                 }, [])
                 .map((p, i) =>
                   p === "..." ? (
-                    <span key={`ellipsis-${i}`} className="px-1 text-xs text-muted-foreground">…</span>
+                    <span key={`ellipsis-${i}`} className="px-1 text-xs text-muted-foreground">ï¿½</span>
                   ) : (
                     <Button
                       key={p}

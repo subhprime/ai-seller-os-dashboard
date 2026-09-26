@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Eye, EyeOff, LoaderCircle } from "lucide-react";
-import { useForm, type FieldValues, type Path, type UseFormReturn } from "react-hook-form";
+import { useForm, type DefaultValues, type FieldValues, type Path, type UseFormReturn } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { ZodType } from "zod";
 import { Button } from "@/components/ui/button";
@@ -32,7 +32,7 @@ export function AuthForm<T extends FieldValues>({
   onSubmit,
 }: {
   schema: ZodType<T>;
-  defaultValues: T;
+  defaultValues: DefaultValues<T>;
   fields: FieldConfig<T>[];
   submitLabel: string;
   footerText: string;

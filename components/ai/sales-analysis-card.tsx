@@ -32,7 +32,7 @@ export function SalesAnalysisCard() {
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <div>
             <CardTitle className="text-base">Sales Analysis</CardTitle>
-            <CardDescription>Daily channel-wise sales performance — 01 to 08 Jul 2025</CardDescription>
+            <CardDescription>Daily channel-wise sales performance ï¿½ 01 to 08 Jul 2025</CardDescription>
           </div>
           <div className="flex flex-wrap gap-3">
             <div className="rounded-2xl border border-border/60 bg-background px-4 py-2.5 text-center">

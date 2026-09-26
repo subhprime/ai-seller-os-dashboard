@@ -34,7 +34,7 @@ export function ProfitAnalysisCard() {
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <div>
             <CardTitle className="text-base">Profit Analysis</CardTitle>
-            <CardDescription>Revenue, costs, fees, ad spend and net profit — Feb to Jul 2025</CardDescription>
+            <CardDescription>Revenue, costs, fees, ad spend and net profit ï¿½ Feb to Jul 2025</CardDescription>
           </div>
           <div className="flex flex-wrap gap-3">
             <div className="rounded-2xl border border-border/60 bg-background px-4 py-2.5 text-center">

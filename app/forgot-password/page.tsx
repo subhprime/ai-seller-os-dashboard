@@ -18,7 +18,7 @@ export default function ForgotPasswordPage() {
   return (
     <AuthShell
       title="Reset your password"
-      subtitle="Enter your registered email and we’ll send a secure reset link."
+      subtitle="Enter your registered email and weï¿½ll send a secure reset link."
       sideTitle="Fast account recovery for your seller team."
       sideDescription="Keep your operations moving with a secure authentication experience built for growing ecommerce businesses."
     >

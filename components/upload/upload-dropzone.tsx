@@ -223,7 +223,7 @@ export function UploadDropzone() {
                         )}
                       </div>
                       <p className="mt-1 text-xs text-muted-foreground">
-                        {formatFileSize(item.file.size)} • {getFileExtension(item.file.name).replace(".", "").toUpperCase()}
+                        {formatFileSize(item.file.size)} ï¿½ {getFileExtension(item.file.name).replace(".", "").toUpperCase()}
                       </p>
                       <div className="mt-3 space-y-2">
                         <Progress value={item.progress} className="h-2.5" />

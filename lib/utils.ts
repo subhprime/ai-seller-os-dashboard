@@ -33,7 +33,7 @@ export function formatCompact(num: number): string {
  * Truncate a string to a given length.
  */
 export function truncate(str: string, length = 40): string {
-  return str.length > length ? `${str.slice(0, length)}…` : str;
+  return str.length > length ? `${str.slice(0, length)}ï¿½` : str;
 }
 
 /**
