@@ -1,4 +1,4 @@
-import { ArrowRight, BrainCircuit, FileBarChart2, DatabaseZap } from "lucide-react";
+﻿import { ArrowRight, BrainCircuit, FileBarChart2, DatabaseZap } from "lucide-react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -60,3 +60,4 @@ export function UploadQuickActions() {
     </Card>
   );
 }
+

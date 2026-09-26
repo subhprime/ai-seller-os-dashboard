@@ -1,4 +1,4 @@
-import { CheckCircle2, CircleDashed, Clock3 } from "lucide-react";
+﻿import { CheckCircle2, CircleDashed, Clock3 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { PLATFORM_LABEL_MAP, PLATFORM_STYLE_MAP, RECOMMENDATIONS } from "@/lib/ai-analysis";
@@ -87,3 +87,4 @@ export function RecommendationTimeline() {
     </Card>
   );
 }
+

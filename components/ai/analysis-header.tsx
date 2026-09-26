@@ -1,4 +1,4 @@
-import { BrainCircuit, RefreshCw, Sparkles } from "lucide-react";
+﻿import { BrainCircuit, RefreshCw, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -82,3 +82,4 @@ export function AnalysisHeader() {
     </section>
   );
 }
+

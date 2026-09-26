@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import {
   ShoppingCart,
@@ -93,3 +93,4 @@ export function CategorySelector({
     </Card>
   );
 }
+

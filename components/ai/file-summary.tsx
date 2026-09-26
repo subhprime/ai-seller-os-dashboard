@@ -1,4 +1,4 @@
-import { CheckCircle2, Clock, FileSpreadsheet, FileText } from "lucide-react";
+﻿import { CheckCircle2, Clock, FileSpreadsheet, FileText } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
@@ -100,3 +100,4 @@ export function FileSummary() {
     </Card>
   );
 }
+

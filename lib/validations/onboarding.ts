@@ -1,4 +1,4 @@
-import { z } from "zod";
+﻿import { z } from "zod";
 
 export const onboardingStep1Schema = z.object({
   businessName: z.string().min(2, "Business name is required."),
@@ -38,3 +38,4 @@ export const onboardingStep3Schema = z.object({
 export type OnboardingStep1Values = z.infer<typeof onboardingStep1Schema>;
 export type OnboardingStep2Values = z.infer<typeof onboardingStep2Schema>;
 export type OnboardingStep3Values = z.infer<typeof onboardingStep3Schema>;
+

@@ -1,38 +1,63 @@
-const meshApiUrl = process.env.NEXT_PUBLIC_MESH_API_URL;
-const meshApiKey = process.env.MESH_API_KEY;
+import "server-only";
 
-export type MeshMessage = {
+const MESH_API_URL = process.env.NEXT_PUBLIC_MESH_API_URL;
+const MESH_API_KEY = process.env.MESH_API_KEY;
+
+type MeshMessage = {
   role: "system" | "user" | "assistant";
   content: string;
 };
 
-export type MeshChatRequest = {
-  model: string;
+type MeshChatInput = {
+  model?: string;
   messages: MeshMessage[];
   temperature?: number;
   max_tokens?: number;
 };
 
-export async function meshChat(request: MeshChatRequest) {
-  if (!meshApiUrl || !meshApiKey) {
-    throw new Error("Mesh API environment variables are missing.");
+export async function meshChat({
+  model = "openai/gpt-4.1-mini",
+  messages,
+  temperature = 0.7,
+  max_tokens = 2000,
+}: MeshChatInput) {
+  if (!MESH_API_URL) {
+    throw new Error("MESH_API_URL is not configured.");
   }
 
-  const response = await fetch(`${meshApiUrl}/chat/completions`, {
+  if (!MESH_API_KEY) {
+    throw new Error("MESH_API_KEY is not configured.");
+  }
+
+  const response = await fetch(`${MESH_API_URL}/chat/completions`, {
     method: "POST",
+
     headers: {
+      Authorization: `Bearer ${MESH_API_KEY}`,
       "Content-Type": "application/json",
-      Authorization: `Bearer ${meshApiKey}`,
-      "X-App-Name": "AI Seller OS",
     },
-    body: JSON.stringify(request),
-    cache: "no-store",
+
+    body: JSON.stringify({
+      model,
+      messages,
+      temperature,
+      max_completion_tokens: max_tokens,
+    }),
   });
 
   if (!response.ok) {
-    const errorText = await response.text();
-    throw new Error(`Mesh API error: ${response.status} ${errorText}`);
+    const error = await response.text();
+
+    console.error("Mesh Error Response:", error);
+
+    throw new Error(`Mesh API error: ${response.status} ${error}`);
   }
 
-  return response.json();
+  const json = await response.json();
+
+  console.log("========== RAW MESH RESPONSE ==========");
+  console.log(JSON.stringify(json, null, 2));
+  console.log("=======================================");
+
+  return json;
 }

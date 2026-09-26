@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { Sparkles, TrendingUp, AlertCircle, Package, Tag, RefreshCcw, ChevronRight } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -144,3 +144,4 @@ export function AiSuggestionsCard() {
     </Card>
   );
 }
+

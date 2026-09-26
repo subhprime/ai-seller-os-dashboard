@@ -1,4 +1,4 @@
-import { AlertTriangle, BrainCircuit, Info, Sparkles, TrendingUp } from "lucide-react";
+﻿import { AlertTriangle, BrainCircuit, Info, Sparkles, TrendingUp } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { AI_INSIGHTS, PLATFORM_LABEL_MAP, PLATFORM_STYLE_MAP } from "@/lib/ai-analysis";
@@ -89,3 +89,4 @@ export function AiInsightsPanel() {
     </Card>
   );
 }
+

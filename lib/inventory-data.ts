@@ -1,4 +1,4 @@
-export type InventoryPlatform = "meesho" | "amazon" | "flipkart";
+﻿export type InventoryPlatform = "meesho" | "amazon" | "flipkart";
 export type InventoryStatus = "in_stock" | "low_stock" | "out_of_stock";
 export type InventoryCategory =
   | "Ethnic Wear"
@@ -118,3 +118,4 @@ export const INVENTORY_STATS = [
     sparkline: [0, 1, 1, 1, 2, 2, 2, 3, 2, 3, 3, 3],
   },
 ] as const;
+

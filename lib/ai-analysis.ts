@@ -1,4 +1,4 @@
-export type AnalysisPlatform = "meesho" | "amazon" | "flipkart" | "all";
+﻿export type AnalysisPlatform = "meesho" | "amazon" | "flipkart" | "all";
 export type InsightType = "opportunity" | "warning" | "critical" | "info";
 export type RecommendationStatus = "pending" | "in_progress" | "completed";
 
@@ -199,3 +199,4 @@ export function fmtCurrency(value: number): string {
     maximumFractionDigits: 0,
   }).format(value);
 }
+

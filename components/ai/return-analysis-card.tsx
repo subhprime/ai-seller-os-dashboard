@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import {
   LineChart,
@@ -136,3 +136,4 @@ export function ReturnAnalysisCard() {
     </Card>
   );
 }
+

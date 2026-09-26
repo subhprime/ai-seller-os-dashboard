@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import {
   TrendingUp,
@@ -170,3 +170,4 @@ export function KpiCards() {
     </div>
   );
 }
+

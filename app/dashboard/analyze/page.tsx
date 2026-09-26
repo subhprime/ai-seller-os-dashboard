@@ -1,4 +1,4 @@
-import { AnalysisHeader } from "@/components/ai/analysis-header";
+﻿import { AnalysisHeader } from "@/components/ai/analysis-header";
 import { FileSummary } from "@/components/ai/file-summary";
 import { ProfitAnalysisCard } from "@/components/ai/profit-analysis-card";
 import { SalesAnalysisCard } from "@/components/ai/sales-analysis-card";
@@ -33,3 +33,4 @@ export default function AnalyzePage() {
     </div>
   );
 }
+

@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { Download, Filter, Plus, Search, Upload } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -24,6 +24,9 @@ export function InventoryToolbar({
   onCategoryChange,
   statusFilter,
   onStatusChange,
+  addOpen,
+onAddOpenChange,
+onImportClick,
 }: {
   searchQuery: string;
   onSearchChange: (value: string) => void;
@@ -33,6 +36,9 @@ export function InventoryToolbar({
   onCategoryChange: (value: InventoryCategory | "all") => void;
   statusFilter: InventoryStatus | "all";
   onStatusChange: (value: InventoryStatus | "all") => void;
+  addOpen: boolean;
+onAddOpenChange: (open: boolean) => void;
+onImportClick: () => void;
 }) {
   return (
     <Card className="border-border/60 shadow-sm">
@@ -90,19 +96,35 @@ export function InventoryToolbar({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <Button variant="outline" className="rounded-xl">
+            <Button
+  variant="outline"
+  className="rounded-xl"
+  onClick={onImportClick}
+>
               <Upload className="mr-2 h-4 w-4" />
               Bulk Import
             </Button>
-            <Button variant="outline" className="rounded-xl">
+            <Button
+  variant="outline"
+  className="rounded-xl"
+  onClick={onImportClick}
+>
               <Download className="mr-2 h-4 w-4" />
               Export
             </Button>
-            <Button variant="outline" className="rounded-xl">
+            <Button
+  variant="outline"
+  className="rounded-xl"
+  onClick={onImportClick}
+>
               <Filter className="mr-2 h-4 w-4" />
               Filters
             </Button>
-            <Button variant="gradient" className="rounded-xl">
+            <Button
+  variant="gradient"
+  className="rounded-xl"
+  onClick={() => onAddOpenChange(true)}
+>
               <Plus className="mr-2 h-4 w-4" />
               Add Product
             </Button>
@@ -112,3 +134,4 @@ export function InventoryToolbar({
     </Card>
   );
 }
+

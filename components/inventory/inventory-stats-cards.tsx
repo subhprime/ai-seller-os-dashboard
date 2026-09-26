@@ -1,4 +1,4 @@
-import { Boxes, CheckCircle2, AlertTriangle, PackageX, TrendingUp, TrendingDown } from "lucide-react";
+﻿import { Boxes, CheckCircle2, AlertTriangle, PackageX, TrendingUp, TrendingDown } from "lucide-react";
 import { INVENTORY_STATS } from "@/lib/inventory-data";
 import { cn } from "@/lib/utils";
 
@@ -69,3 +69,4 @@ export function InventoryStatsCards() {
     </div>
   );
 }
+

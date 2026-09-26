@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import {
   BarChart,
@@ -109,3 +109,4 @@ export function InventoryAnalysisCard() {
     </Card>
   );
 }
+

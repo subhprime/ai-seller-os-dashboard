@@ -1,4 +1,4 @@
-import { ThemeToggle } from "@/components/shared/theme-toggle";
+﻿import { ThemeToggle } from "@/components/shared/theme-toggle";
 import { Logo } from "@/components/shared/logo";
 
 export function AuthShell({
@@ -62,3 +62,4 @@ export function AuthShell({
     </div>
   );
 }
+
